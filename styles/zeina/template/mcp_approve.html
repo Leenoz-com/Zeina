@@ -27,6 +27,8 @@
 	<!-- ENDIF -->
 	</div>
 
+	{% EVENT mcp_approve_ajax_reason_after %}
+
 	<div class="mt-4 flex max-md:flex-col items-center justify-center gap-2 leading-[0] md:me-10">
 		<input type="button" name="confirm" value="{YES_VALUE}" class="btn-primary transition-all duration-300 flex items-center justify-center max-md:w-full">
 		<input type="button" name="cancel" value="{L_NO}" class="btn-primary-outline transition-all duration-300 flex items-center justify-center max-md:w-full">
@@ -65,6 +67,8 @@
 				</div>
 			<!-- ENDIF -->
 			</div>
+
+			{% EVENT mcp_approve_reason_after %}
 
 			<div class="text-center mt-5 py-3 border-t">
 				<p>{MESSAGE_TEXT}</p>

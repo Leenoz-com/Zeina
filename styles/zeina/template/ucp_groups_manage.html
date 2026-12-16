@@ -1,7 +1,7 @@
 <!-- INCLUDE ucp_header.html -->
 
 <h2 class="leading-6"<!-- IF GROUP_COLOUR --> style="color:#{GROUP_COLOUR};"<!-- ENDIF -->>{L_USERGROUPS}<!-- IF GROUP_NAME --> :: {GROUP_NAME}<!-- ENDIF --></h2>
-<p class="mt-1 text-sm text-secondary">{L_GROUPS_EXPLAIN}</p>
+<p class="mt-1 text-sm text-secondary">{L_GROUPS_MANAGE_EXPLAIN}</p>
 
 <form id="ucp" method="post" action="{S_UCP_ACTION}"{S_FORM_ENCTYPE}>
 
@@ -303,6 +303,12 @@
 			<div class="leading-[0]"><i class="iconify" data-mode="style" data-icon="lucide:info" data-width="18" data-height="18" aria-hidden="true"></i></div>
 			<p>{L_NO_LEADERS}</p>
 		</div>
+	</div>
+	<!-- ENDIF -->
+
+	<!-- IF S_LEADER_GROUPS_RESTRICTED -->
+	<div class="mt-4 text-sm text-secondary" role="alert">
+		<p>{L_GROUP_LEADER_RESTRICTED}</p>
 	</div>
 	<!-- ENDIF -->
 

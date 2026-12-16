@@ -118,6 +118,7 @@
 												{% include 'forumlist_icons.html' with {'IMG_STYLE': topicrow.TOPIC_IMG_STYLE} %}
 											</div>
 											<div class="topic-details">
+												<!-- EVENT topiclist_row_prepend -->
 												<div class="flex items-center gap-2 max-md:py-1">
 													<!-- IF topicrow.S_UNREAD_TOPIC -->
 													<a class="unread leading-[0]" href="{topicrow.U_NEWEST_POST}">
@@ -141,6 +142,7 @@
 													<!-- IF topicrow.ATTACH_ICON_IMG --><i class="iconify" data-mode="style" data-icon="ph:paperclip-bold" data-height="16" data-width="16" aria-hidden="true"></i><!-- ENDIF -->
 													{L_POST_BY_AUTHOR} {topicrow.TOPIC_AUTHOR_FULL} &raquo; <span class="text-secondary">{topicrow.FIRST_POST_TIME}</span>
 												</div>
+												<!-- EVENT topiclist_row_append -->
 											</div>
 										</div>
 										<!-- IF .topicrow.pagination -->

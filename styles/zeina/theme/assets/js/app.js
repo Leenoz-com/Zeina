@@ -197,7 +197,10 @@ const zeina = {};
     });
 
     // Scroll to the post
-    var hash_el = $(location.hash)[0];
+    var hash_el = location.hash
+                ? document.getElementById(location.hash.slice(1))
+                : null;
+
     if (hash_el) {
       hash_el.scrollIntoView({
         behavior: 'smooth',

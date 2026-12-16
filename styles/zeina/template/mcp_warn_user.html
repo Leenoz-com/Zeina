@@ -12,8 +12,9 @@
 		<!-- ENDIF -->
 		<div class="details text-sm px-4 py-3">
 			<h3 class="mb-2">{USERNAME_FULL}</h3>
-			<!-- IF RANK_TITLE --><div class="mb-0.5"><span class="font-medium">{L_RANK}{L_COLON}</span> <span class="text-secondary">{RANK_TITLE}</span></div><!-- ENDIF -->
-			<!-- IF RANK_IMG --><div class="mb-0.5" <!-- IF RANK_TITLE --> class="my-2"<!-- ENDIF -->><span><!-- IF not RANK_TITLE -->{L_RANK}{L_COLON}<!-- ENDIF --></span> <div class="flex h-9">{RANK_IMG}</div></div><!-- ENDIF -->
+			<!-- IF RANK_TITLE --><div class="mb-0.5 rank-title"><span class="font-medium">{L_RANK}{L_COLON}</span> <span class="text-secondary">{RANK_TITLE}</span></div><!-- ENDIF -->
+			<!-- IF RANK_IMG --><div class="mb-0.5 rank-image<!-- IF RANK_TITLE --> my-2<!-- ENDIF -->"><span><!-- IF not RANK_TITLE -->{L_RANK}{L_COLON}<!-- ENDIF --></span> <div class="flex h-9">{RANK_IMG}</div></div><!-- ENDIF -->
+			{% EVENT mcp_warn_user_rank_after %}
 			<div class="mb-0.5"><span class="font-medium">{L_JOINED}{L_COLON}</span> <span class="text-secondary">{JOINED}</span></div>
 			<div class="mb-0.5"><span class="font-medium">{L_TOTAL_POSTS}{L_COLON}</span> <span class="text-secondary">{POSTS}</span></div>
 			<div><span class="font-medium">{L_WARNINGS}{L_COLON} </span> <span class="text-secondary">{WARNINGS}</span></div>

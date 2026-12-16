@@ -39,10 +39,10 @@
 							<!-- EVENT ucp_pm_viewmessage_author_full_after -->
 
 							<!-- EVENT ucp_pm_viewmessage_rank_before -->
-							<!-- IF RANK_TITLE --><p class="profile-rank text-xs font-medium text-secondary">{RANK_TITLE}</p><!-- ENDIF -->
+							<!-- IF RANK_TITLE --><p class="profile-rank rank-title text-xs font-medium text-secondary">{RANK_TITLE}</p><!-- ENDIF -->
 							<!-- EVENT ucp_pm_viewmessage_rank_after -->
 						</div>
-						<!-- IF RANK_IMG --><span class="rank-img-sm">{RANK_IMG}</span><!-- ENDIF -->
+						<!-- IF RANK_IMG --><span class="rank-image rank-img-sm">{RANK_IMG}</span><!-- ENDIF -->
 					</div>
 				</div>
 				<div class="zn-dropdown-menu dropdown dropdown-start md:w-80">
@@ -54,37 +54,37 @@
 							<div class="grow flex flex-wrap items-center justify-between">
 								<div>
 									<h5 class="font-semibold">{MESSAGE_AUTHOR_FULL}</h5>
-									<!-- IF RANK_TITLE --><p class="profile-rank leading-6 text-sm text-secondary font-medium">{RANK_TITLE}</p><!-- ENDIF -->
+									<!-- IF RANK_TITLE --><p class="profile-rank rank-title leading-6 text-sm text-secondary font-medium">{RANK_TITLE}</p><!-- ENDIF -->
 								</div>
 								<!-- IF RANK_IMG -->
-								<span class="inline-flex items-center align-middle gap-2 rank-img">{RANK_IMG}</span>
+								<span class="inline-flex items-center align-middle gap-2 rank-image rank-img">{RANK_IMG}</span>
 								<!-- ENDIF -->
 							</div>
 						</div>
-						<ul class="py-3 px-4 flex flex-col gap-2">
-							<li class="profile-posts flex flex-wrap gap-1 text-sm">
+						<div class="py-3 px-4 flex flex-col gap-2">
+							<div class="profile-posts flex flex-wrap gap-1 text-sm">
 								<span class="font-medium">{L_POSTS}{L_COLON}</span>
 								<!-- IF U_AUTHOR_POSTS != '' --><a href="{U_AUTHOR_POSTS}">{AUTHOR_POSTS}</a><!-- ELSE -->{AUTHOR_POSTS}<!-- ENDIF -->
-							</li>
+							</div>
 							<!-- IF AUTHOR_JOINED -->
-							<li class="profile-joined flex flex-wrap gap-1 text-sm">
+							<div class="profile-joined flex flex-wrap gap-1 text-sm">
 								<span class="font-medium">{L_JOINED}{L_COLON}</span> {AUTHOR_JOINED}
-							</li>
+							</div>
 							<!-- ENDIF -->
 
 							<!-- EVENT ucp_pm_viewmessage_custom_fields_before -->
 							<!-- BEGIN custom_fields -->
 							<!-- IF not custom_fields.S_PROFILE_CONTACT -->
-							<li class="profile-custom-field profile-{custom_fields.PROFILE_FIELD_IDENT} flex flex-wrap gap-1 text-sm">
+							<div class="profile-custom-field profile-{custom_fields.PROFILE_FIELD_IDENT} flex flex-wrap gap-1 text-sm">
 								<span class="font-medium">{custom_fields.PROFILE_FIELD_NAME}{L_COLON}</span> {custom_fields.PROFILE_FIELD_VALUE}
-							</li>
+							</div>
 								<!-- ENDIF -->
 							<!-- END custom_fields -->
 							<!-- EVENT ucp_pm_viewmessage_custom_fields_after -->
 
 							<!-- EVENT ucp_pm_viewmessage_contact_fields_before -->
 							<!-- IF .contact -->
-							<li class="mt-2 profile-contact text-sm flex flex-wrap items-center gap-1" {CONTACT_USER}>
+							<div class="mt-2 profile-contact text-sm flex flex-wrap items-center gap-1" title="{CONTACT_USER}">
 								<div class="md:hidden font-medium mb-1">{L_CONTACT}{L_COLON}</div>
 								{% set icons = {pm: 'ph:chat-circle-dots', email: 'fluent:mail-24-regular', phpbb_icq: 'fontisto:icq', phpbb_aol: 'simple-icons:aol', phpbb_website: 'ph:globe', phpbb_youtube: 'ri:youtube-line', phpbb_facebook: 'ri:facebook-circle-line', phpbb_skype: 'ri:skype-fill', phpbb_twitter: 'ri:twitter-x-fill', phpbb_yahoo: 'mdi:yahoo'} %}
 								<!-- BEGIN contact -->
@@ -93,10 +93,10 @@
 									<span class="md:hidden">{contact.NAME}</span>
 								</a>
 								<!-- END contact -->
-							</li>
+							</div>
 							<!-- ENDIF -->
 							<!-- EVENT ucp_pm_viewmessage_contact_fields_after -->
-						</ul>
+						</div>
 					</div>
 				</div>
 			</div>
